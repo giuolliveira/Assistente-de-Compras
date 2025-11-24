@@ -36,7 +36,7 @@ const App: React.FC = () => {
       messages: [{
         id: 'init',
         type: MessageType.AI,
-        text: 'Olá! Sou seu assistente de compras pessoal. O que você está procurando hoje?',
+        text: '"Olá! Sou seu assistente de compras pessoal. O que você deseja encontrar hoje?',
       }],
     };
     setConversations(prev => [newConversation, ...prev]);
